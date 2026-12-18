@@ -3,7 +3,7 @@ const path = require("path");
 const Image = require("@11ty/eleventy-img");
 const slugify = require("slugify");
 const markdownIt = require("markdown-it");
-const milt = require("markdown-it-link-target");
+const milt = require("markdown-it-link-attributes");
 const filters = require("./src/utils/filters");
 /**
  * @typedef {import('@11ty/eleventy/src/UserConfig')} EleventyConfig

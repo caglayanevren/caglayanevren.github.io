@@ -1,14 +1,17 @@
 {
     "section0": {
         "text": "✴︎",
-        "url": "index.html"
+        "url": "index.html",
+        "label": "Ana sayfa"
     },
     "section1": {
         "text": "me",
-        "url": "index.html#me"
+        "url": "index.html#me",
+        "label": "about me"
     },
     "section2": {
         "text": "works",
-        "url": "index.html#works"
+        "url": "index.html#works",
+        "label": "examples of my work"
     }
 }

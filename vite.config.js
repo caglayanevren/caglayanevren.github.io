@@ -36,4 +36,11 @@ export default defineConfig({
         emptyOutDir: true,
     },
     plugins: [],
+    css: {
+        preprocessorOptions: {
+            scss: {
+                silenceDeprecations: ['import', 'global-builtin', 'color-functions', 'mixed-decls'],
+            },
+        },
+    },
 });

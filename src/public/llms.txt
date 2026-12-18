@@ -1,0 +1,29 @@
+# Evren Çağlayan — Portfolio
+
+> Personal portfolio of Evren Çağlayan, a web developer and designer based in Ankara, Turkey. Focuses on static/Jamstack websites (11ty, Vite, Next.js), Notion-powered publishing, and digital editorial design.
+
+## About
+
+Evren Çağlayan holds a Master's degree in Biology before transitioning into visual design—starting with book and magazine print layouts and moving into digital design and web development. Currently focused on frontend engineering and static web architecture.
+
+- **Role:** Web Developer & Web Designer
+- **Location:** Ankara, Turkey
+- **Core Technologies:** HTML5, CSS3/SCSS, JavaScript, Typescript, React, 11ty (Eleventy), Nunjucks, Vite, Next.js, Bootstrap, Tailwind CSS, Joomla CMS
+
+## Selected Works
+
+- [Sangha Aspat](https://www.sanghaaspat.com): Notion-integrated, responsive website built with Next.js. ([Credits](https://www.sanghaaspat.com/humans.txt))
+- [Sabancı Annual Report 2022](https://yatirimciiliskileri.sabanci.com/2022-Digital-Annual-Report/en/index.html): Static, responsive digital annual report built with 11ty, Vite, and FullPage.js. ([Credits](https://yatirimciiliskileri.sabanci.com/2022-Digital-Annual-Report/humans.txt))
+- [Aster Textile](https://www.astertextile.com): Responsive corporate website built on Joomla CMS. ([Credits](https://www.astertextile.com/humans.txt))
+- [Garanti Emeklilik 2015 Annual Report](https://www.garantiemeklilik.com.tr/faaliyetraporu2015/en/index.html): Static, responsive annual report built with HTML5, CSS, and jQuery; [ARC Award winner (2016)](https://mercommawards.com/arc/archive/2016/categoryWinners/onlineInteractive.htm#insFin).
+- [Borusan 2019 Annual Report](https://www.borusan.com/Uploads/raporlar/faaliyet/2019/home.html): Static, responsive annual report built with Parcel Bundler, SCSS, jQuery, and FullPage.js. ([Credits](https://www.borusan.com/Uploads/raporlar/faaliyet/2019/assets/images/humans.5adc550a.txt))
+- [Ulvi Kocailik Personel Site](https://www.ulvikocailik.com.tr/): Responsive personal website built on Joomla CMS. ([Credits](https://www.ulvikocailik.com.tr/humans.txt))
+
+## Contact & Profiles
+
+- **Email:** mailto:caglayanevren@gmail.com
+- **Portfolio:** https://caglayanevren.github.io/
+- **GitHub:** https://github.com/caglayanevren
+- **LinkedIn:** https://www.linkedin.com/in/caglayanevren/
+- **X (Twitter):** https://twitter.com/caglayanevren
+- **Colophon:** https://caglayanevren.github.io/humans.txt

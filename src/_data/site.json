@@ -1,6 +1,6 @@
 {
     "siteName": "Evren Caglayan",
-    "siteDescription": "Evren Caglayan's web protfolio page",
+    "siteDescription": "Evren Caglayan is an Ankara-based web developer and designer building websites and digital reports with Astro, 11ty, Vite, Joomla CMS and Next.js.",
     "siteBase": "https://caglayanevren.github.io",
     "fetchall": false
 }

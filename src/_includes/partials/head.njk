@@ -10,6 +10,7 @@
 <link rel="apple-touch-icon" sizes="152x152" href="{{ relative_path }}/152x152.png">
 <link rel="shortcut icon" href="{{ relative_path }}/favicon.ico" type="image/x-icon">
 <link rel="icon" href="{{ relative_path }}/favicon.png">
+<link rel="canonical" href="https://caglayanevren.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="https://fonts.gstatic.com/s/inter{{fontVersions[0]}}UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7W0Q5n-wU.woff2" crossorigin="true">
@@ -25,9 +26,191 @@
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 {# Twitter #}
-<meta property="twitter:card" content="summary_large_image" />
-<meta property="twitter:url" content="{{ site.siteBase }}" />
-<meta property="twitter:title" content="{{ page_title }}" />
-<meta property="twitter:description" content="{{ description }}" />
-<meta property="twitter:image" content="{{ site.siteBase }}/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:url" content="{{ site.siteBase }}" />
+<meta name="twitter:title" content="{{ page_title }}" />
+<meta name="twitter:description" content="{{ description }}" />
+<meta name="twitter:image" content="{{ site.siteBase }}/og-image.jpg" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://caglayanevren.github.io/#person",
+      "name": "Evren Çağlayan",
+      "alternateName": "Evren Caglayan",
+      "url": "https://caglayanevren.github.io/",
+      "image": "https://caglayanevren.github.io/og-image.jpg",
+      "email": "mailto:caglayanevren@gmail.com",
+      "jobTitle": "Web Developer & Web Designer",
+      "description": "Ankara-based web developer and designer with an M.S. in Biology and a background in book and magazine layout design, specializing in static websites and frontend development.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ankara",
+        "addressCountry": "TR"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Master's degree",
+        "about": "Biology"
+      },
+      "knowsAbout": [
+        "HTML5",
+        "CSS3",
+        "SCSS",
+        "JavaScript",
+        "Typescript",
+        "React",
+        "11ty (Eleventy)",
+        "Nunjucks",
+        "Vite",
+        "Next.js",
+        "Bootstrap",
+        "Tailwind CSS",
+        "Joomla CMS"
+        "Web Design",
+        "Frontend Development",
+        "Editorial Layout Design"
+      ],
+      "sameAs": [
+        "https://github.com/caglayanevren",
+        "https://www.linkedin.com/in/caglayanevren/",
+        "https://twitter.com/caglayanevren"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://caglayanevren.github.io/#website",
+      "url": "https://caglayanevren.github.io/",
+      "name": "Evren Caglayan | Portfolio",
+      "description": "Portfolio of Evren Caglayan, Ankara-based web developer and designer specializing in static websites (11ty, Vite), Next.js, and digital editorial design.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://caglayanevren.github.io/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://caglayanevren.github.io/#webpage",
+      "url": "https://caglayanevren.github.io/",
+      "name": "Evren Caglayan | Portfolio",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://caglayanevren.github.io/#website"
+      },
+      "about": {
+        "@id": "https://caglayanevren.github.io/#person"
+      },
+      "mainEntity": {
+        "@id": "https://caglayanevren.github.io/#person"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://caglayanevren.github.io/og-image.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "hasPart": {
+        "@id": "https://caglayanevren.github.io/#works"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://caglayanevren.github.io/#works",
+      "name": "Selected Works",
+      "numberOfItems": 6,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Sangha Aspat",
+            "url": "https://www.sanghaaspat.com",
+            "description": "Notion integrated, responsive website with Next.js.",
+            "keywords": ["Notion", "Next.js", "Responsive Web Design"],
+            "creator": {
+              "@id": "https://caglayanevren.github.io/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Sabancı Annual Report 2022",
+            "url": "https://yatirimciiliskileri.sabanci.com/2022-Digital-Annual-Report/en/index.html",
+            "description": "Static, responsive website with 11ty, Vite, and FullPage.js.",
+            "keywords": ["11ty", "Vite", "FullPage.js", "Annual Report"],
+            "creator": {
+              "@id": "https://caglayanevren.github.io/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Aster Textile",
+            "url": "https://www.astertextile.com",
+            "description": "Joomla CMS responsive website.",
+            "keywords": ["Joomla CMS", "Responsive Web Design"],
+            "creator": {
+              "@id": "https://caglayanevren.github.io/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Garanti Emeklilik 2015 Annual Report",
+            "url": "https://www.garantiemeklilik.com.tr/faaliyetraporu2015/en/index.html",
+            "description": "Static responsive website with HTML5, CSS, and jQuery. Awarded by ARC.",
+            "keywords": ["HTML5", "CSS", "jQuery", "Annual Report"],
+            "award": "ARC Award (2016)",
+            "creator": {
+              "@id": "https://caglayanevren.github.io/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Borusan 2019 Annual Report",
+            "url": "https://www.borusan.com/Uploads/raporlar/faaliyet/2019/home.html",
+            "description": "Static responsive website with Parcel Bundler, SCSS, jQuery, and FullPage.js.",
+            "keywords": ["Parcel Bundler", "SCSS", "jQuery", "FullPage.js", "Annual Report"],
+            "creator": {
+              "@id": "https://caglayanevren.github.io/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Ulvi Kocailik Personal Site",
+            "url": "https://www.ulvikocailik.com.tr/",
+            "description": "Joomla CMS responsive website.",
+            "keywords": ["Joomla CMS", "Responsive Web Design"],
+            "creator": {
+              "@id": "https://caglayanevren.github.io/#person"
+            }
+          }
+        },
+      ]
+    }
+  ]
+}
+</script>
+
 </head>
