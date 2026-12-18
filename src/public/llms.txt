@@ -8,7 +8,7 @@ Evren Çağlayan holds a Master's degree in Biology before transitioning into vi
 
 - **Role:** Web Developer & Web Designer
 - **Location:** Ankara, Turkey
-- **Core Technologies:** HTML5, CSS3/SCSS, JavaScript, Typescript, React, 11ty (Eleventy), Nunjucks, Vite, Next.js, Bootstrap, Tailwind CSS, Joomla CMS
+- **Core Technologies:** HTML5, CSS3/SCSS, JavaScript, Typescript, React, Astro, 11ty (Eleventy), Nunjucks, Vite, Next.js, Bootstrap, Tailwind CSS, Joomla CMS
 
 ## Selected Works
 
@@ -17,7 +17,7 @@ Evren Çağlayan holds a Master's degree in Biology before transitioning into vi
 - [Aster Textile](https://www.astertextile.com): Responsive corporate website built on Joomla CMS. ([Credits](https://www.astertextile.com/humans.txt))
 - [Garanti Emeklilik 2015 Annual Report](https://www.garantiemeklilik.com.tr/faaliyetraporu2015/en/index.html): Static, responsive annual report built with HTML5, CSS, and jQuery; [ARC Award winner (2016)](https://mercommawards.com/arc/archive/2016/categoryWinners/onlineInteractive.htm#insFin).
 - [Borusan 2019 Annual Report](https://www.borusan.com/Uploads/raporlar/faaliyet/2019/home.html): Static, responsive annual report built with Parcel Bundler, SCSS, jQuery, and FullPage.js. ([Credits](https://www.borusan.com/Uploads/raporlar/faaliyet/2019/assets/images/humans.5adc550a.txt))
-- [Ulvi Kocailik Personel Site](https://www.ulvikocailik.com.tr/): Responsive personal website built on Joomla CMS. ([Credits](https://www.ulvikocailik.com.tr/humans.txt))
+- [Ulvi Kocailik Personal Site](https://www.ulvikocailik.com.tr/): Responsive personal website built on Joomla CMS. ([Credits](https://www.ulvikocailik.com.tr/humans.txt))
 
 ## Contact & Profiles
 
