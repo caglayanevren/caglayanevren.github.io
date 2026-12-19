@@ -8,7 +8,7 @@ Evren Çağlayan holds a Master's degree in Biology before transitioning into vi
 
 - **Role:** Web Developer & Web Designer
 - **Location:** Ankara, Turkey
-- **Core Technologies:** HTML5, CSS3/SCSS, JavaScript, Typescript, React, Astro, 11ty (Eleventy), Nunjucks, Vite, Next.js, Bootstrap, Tailwind CSS, Joomla CMS
+- **Core Technologies:** HTML5, CSS3/SCSS, JavaScript, TypeScript, React, Astro, 11ty (Eleventy), Nunjucks, Vite, Next.js, Bootstrap, Tailwind CSS, Joomla CMS
 
 ## Selected Works
 
@@ -25,5 +25,5 @@ Evren Çağlayan holds a Master's degree in Biology before transitioning into vi
 - **Portfolio:** https://caglayanevren.github.io/
 - **GitHub:** https://github.com/caglayanevren
 - **LinkedIn:** https://www.linkedin.com/in/caglayanevren/
-- **X (Twitter):** https://twitter.com/caglayanevren
+- **X (Twitter):** https://x.com/caglayanevren
 - **Colophon:** https://caglayanevren.github.io/humans.txt
